@@ -62,7 +62,7 @@ pub(crate) fn gen_all_variants_with(
     let catchall = which_fn.catchall_arm();
     Some(quote! {
         #signature {
-            #[allow(unused_variables, deprecated)]
+            #[allow(unused_variables, deprecated, unused_assignments)]
             match self {
                 #(#pairs)*
                 #catchall
